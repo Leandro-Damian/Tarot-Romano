@@ -137,7 +137,7 @@ const SOCIAL_LINKS = [
 ]
 
 const SECTION_TITLE =
-  'font-serif font-semibold text-purple-100 tracking-wide leading-tight'
+  'font-serif font-semibold text-purple-100 tracking-[0.01em] leading-tight'
 
 const CTA_BUTTON =
   'inline-block rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 px-8 py-3.5 font-sans text-sm font-medium text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_20px_rgba(168,85,247,0.5)]'
@@ -247,14 +247,14 @@ function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-purple-900/40 bg-[#07020d]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-purple-500/20 bg-[#07020d]/70 backdrop-blur-xl">
       <nav
         className="relative z-50 mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8"
         aria-label="Navegación principal"
       >
         <a
           href="#inicio"
-          className="font-serif text-lg font-semibold tracking-wide text-purple-100 transition-colors duration-300 hover:text-purple-300"
+          className="font-serif text-xl font-semibold tracking-[0.01em] text-purple-100 transition-colors duration-300 hover:text-purple-300"
           onClick={() => setMenuOpen(false)}
         >
           Tarot Romano
@@ -294,7 +294,7 @@ function Navbar() {
 
       <div
         id="mobile-menu"
-        className={`absolute left-0 right-0 top-full z-50 overflow-hidden border-b border-purple-900/40 bg-[#07020d]/98 shadow-xl shadow-purple-950/40 backdrop-blur-md transition-all duration-300 ease-out md:hidden ${
+        className={`absolute left-0 right-0 top-full z-50 overflow-hidden border-b border-purple-500/20 bg-[#07020d]/70 shadow-xl shadow-purple-950/40 backdrop-blur-xl transition-all duration-300 ease-out md:hidden ${
           menuOpen
             ? 'visible max-h-[min(80vh,28rem)] translate-y-0 opacity-100'
             : 'pointer-events-none invisible max-h-0 -translate-y-2 opacity-0'
@@ -531,7 +531,7 @@ function Lecturas() {
           {LECTURAS.map((lectura) => (
             <article
               key={lectura.title}
-              className={`flex flex-col p-6 transition-all duration-300 hover:-translate-y-1 hover:border-purple-500/50 hover:bg-purple-950/30 ${GLASS_PANEL}`}
+              className={`flex h-full flex-col p-6 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-violet-400/35 hover:bg-purple-950/35 hover:shadow-[0_10px_30px_-12px_rgba(124,58,237,0.38),0_0_20px_-10px_rgba(217,170,84,0.2)] ${GLASS_PANEL}`}
             >
               <LecturaCardTitle Icon={lectura.Icon} title={lectura.title} />
               <p className="mb-4 flex-1 font-sans text-sm leading-relaxed text-gray-400">
