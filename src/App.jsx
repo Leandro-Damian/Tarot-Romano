@@ -16,6 +16,7 @@ import {
   Wand2,
   X,
 } from 'lucide-react'
+import AmbientBackground from './components/AmbientBackground'
 
 /**
  * Imágenes en public/images/
@@ -695,7 +696,8 @@ function Footer() {
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#07020d] font-sans text-white">
+    <div className="relative isolate min-h-screen font-sans text-white">
+      <AmbientBackground />
       <Navbar />
       <main>
         <Hero />
