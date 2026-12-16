@@ -326,9 +326,6 @@ function Hero() {
       <CosmosGlow variant="hero" />
       <div className="relative z-10 mx-auto flex min-h-[70vh] max-w-6xl items-center px-4 sm:px-6 lg:px-8">
         <div className="w-full text-center">
-          <p className="mx-auto mb-6 inline-flex w-fit items-center rounded-full border border-purple-400/20 bg-purple-950/30 px-4 py-1.5 font-sans text-[11px] font-medium uppercase tracking-[0.28em] text-purple-200/90 shadow-[0_0_24px_rgba(88,28,135,0.16)] backdrop-blur-sm sm:text-xs">
-            Espacio Holístico &amp; Tarot
-          </p>
           <h1
             className={`${SECTION_TITLE} mb-6 text-4xl leading-tight drop-shadow-[0_0_28px_rgba(168,85,247,0.16)] sm:text-5xl md:text-6xl`}
           >
@@ -432,7 +429,7 @@ function Terapias() {
 
             <div className="space-y-8">
               <div>
-                <h4 className="mb-3 font-sans text-lg font-medium text-purple-100">
+                <h4 className="mb-3 font-sans text-lg font-medium text-champagne/90">
                   ¿Cómo funciona?
                 </h4>
                 <p className="font-sans text-sm leading-relaxed text-gray-400 sm:text-base">
@@ -444,7 +441,7 @@ function Terapias() {
               </div>
 
               <div>
-                <h4 className="mb-3 font-sans text-lg font-medium text-purple-100">
+                <h4 className="mb-3 font-sans text-lg font-medium text-champagne/90">
                   ¿Qué podemos trabajar?
                 </h4>
                 <ul className="space-y-2 pl-1">
@@ -454,7 +451,7 @@ function Terapias() {
                       className="flex items-start gap-3 font-sans text-sm text-gray-400 sm:text-base"
                     >
                       <span
-                        className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-purple-400"
+                        className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne/70"
                         aria-hidden="true"
                       />
                       <span>{item}</span>
@@ -464,7 +461,7 @@ function Terapias() {
               </div>
 
               <div>
-                <h4 className="mb-3 font-sans text-lg font-medium text-purple-100">
+                <h4 className="mb-3 font-sans text-lg font-medium text-champagne/90">
                   ¿Para quién es recomendable?
                 </h4>
                 <p className="font-sans text-sm leading-relaxed text-gray-400 sm:text-base">
@@ -572,7 +569,7 @@ function Contacto() {
                   aria-hidden="true"
                 />
                 <div>
-                  <p className="mb-1 font-sans text-sm font-medium text-purple-100">
+                  <p className="mb-1 font-sans text-sm font-medium text-champagne/90">
                     Ubicación
                   </p>
                   <p className="font-sans text-sm leading-relaxed text-gray-400">
@@ -586,7 +583,7 @@ function Contacto() {
                   aria-hidden="true"
                 />
                 <div>
-                  <p className="mb-1 font-sans text-sm font-medium text-purple-100">
+                  <p className="mb-1 font-sans text-sm font-medium text-champagne/90">
                     Modalidad
                   </p>
                   <p className="font-sans text-sm leading-relaxed text-gray-400">
@@ -663,36 +660,108 @@ function Contacto() {
 
 function Footer() {
   return (
-    <footer className="border-t border-purple-900/40 bg-[#05010a] py-10 md:py-12">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-8 flex flex-col items-center gap-4 md:mb-10">
-          <p className="font-sans text-xs uppercase tracking-widest text-gray-500">
-            Medios de pago aceptados
-          </p>
-          <ul className="flex flex-wrap items-center justify-center gap-3">
-            {PAYMENT_METHODS.map(({ name, className }) => (
-              <li key={name}>
-                <span
-                  className={`inline-flex rounded-lg border bg-purple-950/30 px-4 py-2 font-sans text-xs font-semibold tracking-wide sm:text-sm ${className}`}
+    <footer className="relative overflow-hidden border-t border-champagne/20 bg-[#05010a] bg-[url('/images/bg.webp')] bg-cover bg-center">
+      <div
+        className="absolute inset-0 bg-gradient-to-b from-[#07020d]/90 via-[#07020d]/75 to-[#05010a]/90"
+        aria-hidden="true"
+      />
+      <div className="relative z-10 mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div>
+            <div className="mb-4 flex items-center gap-3">
+              <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-champagne/25 bg-purple-950/30 text-champagne/90 shadow-[0_0_18px_rgba(233,180,146,0.1)]">
+                <Sparkles className="h-5 w-5" aria-hidden="true" />
+              </span>
+              <p className="font-serif text-2xl font-semibold tracking-[0.01em] text-purple-100">
+                Tarot Romano
+              </p>
+            </div>
+            <p className="max-w-sm font-sans text-sm leading-relaxed text-gray-300/90">
+              Un espacio sagrado para escuchar tu intuición, armonizar tu energía y encontrar claridad en tu camino.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="mb-4 font-serif text-xl font-semibold tracking-[0.01em] text-champagne">
+              Navegación
+            </h3>
+            <ul className="space-y-3">
+              {NAV_LINKS.map((link) => (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    className="font-sans text-sm text-gray-300/90 transition-colors duration-300 hover:text-champagne"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-4 font-serif text-xl font-semibold tracking-[0.01em] text-champagne">
+              Enlaces de interés
+            </h3>
+            <ul className="space-y-3">
+              <li>
+                <a
+                  href="https://lecturafree.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-sans text-sm text-gray-300/90 transition-colors duration-300 hover:text-champagne"
                 >
-                  {name}
+                  Tarot Gratis Online
+                </a>
+              </li>
+              <li>
+                <span className="inline-flex cursor-default items-center gap-2 font-sans text-sm text-gray-400/80">
+                  <span>Link-In-Bio</span>
+                  <span className="rounded-full border border-champagne/20 bg-purple-950/30 px-2 py-0.5 text-[10px] uppercase tracking-[0.14em] text-champagne/75">
+                    Próximamente
+                  </span>
                 </span>
               </li>
-            ))}
-          </ul>
+              <li>
+                <span className="inline-flex cursor-default items-center gap-2 font-sans text-sm text-gray-400/80">
+                  <span>Obtén tu carta del día</span>
+                  <span className="rounded-full border border-champagne/20 bg-purple-950/30 px-2 py-0.5 text-[10px] uppercase tracking-[0.14em] text-champagne/75">
+                    Próximamente
+                  </span>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-4 font-serif text-xl font-semibold tracking-[0.01em] text-champagne">
+              Medios de pago
+            </h3>
+            <ul className="flex flex-col items-start gap-3">
+              {PAYMENT_METHODS.map(({ name, className }) => (
+                <li key={name}>
+                  <span
+                    className={`inline-flex rounded-lg border bg-purple-950/30 px-4 py-2 font-sans text-xs font-semibold tracking-wide sm:text-sm ${className}`}
+                  >
+                    {name}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
-        <div className="flex flex-col items-center gap-4 border-t border-purple-900/30 pt-8 text-center md:flex-row md:items-center md:justify-between md:gap-6 md:text-left">
+        <div className="mt-10 flex flex-col items-center gap-4 border-t border-champagne/15 pt-6 text-center md:flex-row md:items-center md:justify-between md:gap-6 md:text-left">
           <p className="font-sans text-sm text-gray-400">
-            © 2026 Tarot Romano - Todos los derechos reservados.
+            © 2027 Tarot Romano
           </p>
           <a
             href="https://chumbitadev.netlify.app"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-sans text-sm text-purple-400/90 transition-colors duration-300 hover:text-purple-300"
+            className="font-sans text-sm text-purple-300/90 transition-colors duration-300 hover:text-champagne"
           >
-            chumbitadev - Técnico Superior en programación 🖥️
+            Hecho por chumbitadev 🖥️
           </a>
         </div>
       </div>
