@@ -326,16 +326,22 @@ function Hero() {
       <CosmosGlow variant="hero" />
       <div className="relative z-10 mx-auto flex min-h-[70vh] max-w-6xl items-center px-4 sm:px-6 lg:px-8">
         <div className="w-full text-center">
+          <p className="mx-auto mb-6 inline-flex w-fit items-center rounded-full border border-purple-400/20 bg-purple-950/30 px-4 py-1.5 font-sans text-[11px] font-medium uppercase tracking-[0.28em] text-purple-200/90 shadow-[0_0_24px_rgba(88,28,135,0.16)] backdrop-blur-sm sm:text-xs">
+            Espacio Holístico &amp; Tarot
+          </p>
           <h1
-            className={`${SECTION_TITLE} mb-6 text-4xl leading-tight sm:text-5xl md:text-6xl`}
+            className={`${SECTION_TITLE} mb-6 text-4xl leading-tight drop-shadow-[0_0_28px_rgba(168,85,247,0.16)] sm:text-5xl md:text-6xl`}
           >
             ¡Hola, soy Alejandra!
           </h1>
-          <p className="mx-auto mb-10 max-w-3xl font-sans text-base leading-relaxed text-gray-300 sm:text-lg">
+          <p className="mx-auto mb-10 max-w-3xl font-sans text-base leading-relaxed text-gray-200/85 sm:text-lg">
             Terapeuta Holística, especializada en flores de bach, reiki, operadora
             de mesa cuántica, tarotista y especialista en rituales de velomancia.
           </p>
-          <a href="#contacto" className={CTA_BUTTON}>
+          <a
+            href="#contacto"
+            className="inline-block rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 px-8 py-3.5 font-sans text-sm font-medium text-white shadow-[0_0_22px_rgba(124,58,237,0.28)] transition-all duration-300 ease-out hover:scale-[1.02] hover:shadow-[0_0_36px_rgba(168,85,247,0.42),0_0_16px_rgba(217,170,84,0.14)] active:scale-[0.99]"
+          >
             Reservar una consulta
           </a>
         </div>
@@ -363,10 +369,10 @@ function SobreMi() {
             '/images/sobre-mi.png',
           ]}
           alt="Alejandra Romano — Tarot Romano"
-          className="aspect-square w-full rounded-2xl border border-purple-800/50 object-cover object-center md:order-1 lg:max-h-[520px]"
+          className="aspect-square w-full rounded-2xl border border-white/10 object-cover object-center shadow-[0_0_0_1px_rgba(196,181,253,0.08),0_12px_40px_-12px_rgba(88,28,135,0.45),0_0_28px_-10px_rgba(217,170,84,0.12)] md:order-1 lg:max-h-[520px]"
           placeholder={
             <div
-              className="flex aspect-square w-full items-center justify-center rounded-2xl border border-dashed border-purple-800/50 bg-purple-950/20 md:order-1"
+              className="flex aspect-square w-full items-center justify-center rounded-2xl border border-white/10 bg-purple-950/20 shadow-[0_0_0_1px_rgba(196,181,253,0.08),0_12px_40px_-12px_rgba(88,28,135,0.45),0_0_28px_-10px_rgba(217,170,84,0.12)] backdrop-blur-sm md:order-1"
               aria-label="Foto de perfil de Alejandra Romano"
             >
               {fotoPlaceholder}
@@ -394,7 +400,7 @@ function SobreMi() {
 function Terapias() {
   const imagenPlaceholder = (
     <div
-      className="flex min-h-[240px] w-full items-center justify-center rounded-2xl border border-dashed border-purple-800/50 bg-purple-950/20 md:order-2"
+      className="flex min-h-[240px] w-full items-center justify-center bg-purple-950/20"
       aria-hidden="true"
     >
       <span className="font-sans text-sm text-gray-500">
@@ -477,7 +483,7 @@ function Terapias() {
           </div>
 
           {/* md+: imagen derecha — object-contain para ver la foto completa sin recorte */}
-          <div className="overflow-hidden rounded-2xl border border-purple-800/50 bg-purple-950/10 md:order-2">
+          <div className="overflow-hidden rounded-2xl border border-white/10 bg-purple-950/15 shadow-[0_0_0_1px_rgba(196,181,253,0.08),0_12px_40px_-12px_rgba(88,28,135,0.4),0_0_28px_-10px_rgba(217,170,84,0.1)] backdrop-blur-sm md:order-2">
             <AssetImage
               sources={[
                 ASSETS.mesaCuantica,
